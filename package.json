@@ -1,0 +1,31 @@
+{
+	"name": "downloads",
+	"version": "0.1.0",
+	"private": true,
+	"description": "List ~/Downloads newest first in Dupin",
+	"keywords": ["dupin-extension"],
+	"dupin": {
+		"title": "Downloads",
+		"keyword": "dl",
+		"icon": "sf:arrow.down.circle",
+		"match": "words",
+		"capabilities": {
+			"files": {
+				"downloads": { "kind": "directory", "access": ["list"], "path": "~/Downloads" }
+			},
+			"exec": {
+				"list": {
+					"program": "/bin/ls",
+					"args": ["-l", "-n", "-i", "-t", "-D", "%s", "Downloads"],
+					"output": true,
+					"outputBytes": 1048576,
+					"background": true
+				},
+				"open": {
+					"program": "/usr/bin/open",
+					"args": ["{path}"]
+				}
+			}
+		}
+	}
+}
