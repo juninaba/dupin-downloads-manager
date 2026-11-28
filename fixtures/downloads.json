@@ -1,0 +1,338 @@
+{
+	"fixture": 1,
+	"description": "Lists ~/Downloads newest first, narrows it by name, and copies, reveals and opens a file. `ls` printed this listing on a Mac; データ.txt is stored decomposed (NFD).",
+	"environment": {
+		"now": "2026-11-28T12:00:00Z"
+	},
+	"replies": {
+		"exec": [
+			{
+				"profile": "list",
+				"stdout": "total 40\n143246934 -rw-r--r--@ 1 501  0   2 1795867140 請求書 11月.pdf\n143246929 -rw-r--r--@ 1 501  0   3 1795866900 Report 2026.pdf\n143246935 -rw-r--r--@ 1 501  0   3 1795865400 \u30c6\u3099\u30fc\u30bf.txt\n143246928 drwxr-xr-x@ 2 501  0  64 1795860000 Archive\n143246931 -rw-r--r--@ 1 501  0   3 1795770000 photo.JPG\n143246930 -rw-r--r--@ 1 501  0   1 1795165200 old-invoice.pdf\n"
+			},
+			{
+				"profile": "open",
+				"args": [
+					"/Users/dupin/Downloads/Report 2026.pdf"
+				]
+			}
+		]
+	},
+	"steps": [
+		{
+			"query": "",
+			"expect": {
+				"rows": [
+					{
+						"actions": [
+							{
+								"run": {
+									"action": "open",
+									"data": {
+										"path": "/Users/dupin/Downloads/請求書 11月.pdf"
+									}
+								},
+								"title": "Open"
+							},
+							{
+								"reveal": "/Users/dupin/Downloads/請求書 11月.pdf",
+								"title": "Reveal in Finder"
+							},
+							{
+								"copy": "/Users/dupin/Downloads/請求書 11月.pdf",
+								"title": "Copy Path"
+							}
+						],
+						"id": "143246934",
+						"title": "請求書 11月.pdf"
+					},
+					{
+						"actions": [
+							{
+								"run": {
+									"action": "open",
+									"data": {
+										"path": "/Users/dupin/Downloads/Report 2026.pdf"
+									}
+								},
+								"title": "Open"
+							},
+							{
+								"reveal": "/Users/dupin/Downloads/Report 2026.pdf",
+								"title": "Reveal in Finder"
+							},
+							{
+								"copy": "/Users/dupin/Downloads/Report 2026.pdf",
+								"title": "Copy Path"
+							}
+						],
+						"id": "143246929",
+						"title": "Report 2026.pdf"
+					},
+					{
+						"actions": [
+							{
+								"run": {
+									"action": "open",
+									"data": {
+										"path": "/Users/dupin/Downloads/\u30c6\u3099\u30fc\u30bf.txt"
+									}
+								},
+								"title": "Open"
+							},
+							{
+								"reveal": "/Users/dupin/Downloads/\u30c6\u3099\u30fc\u30bf.txt",
+								"title": "Reveal in Finder"
+							},
+							{
+								"copy": "/Users/dupin/Downloads/\u30c6\u3099\u30fc\u30bf.txt",
+								"title": "Copy Path"
+							}
+						],
+						"id": "143246935",
+						"title": "データ.txt"
+					},
+					{
+						"actions": [
+							{
+								"run": {
+									"action": "open",
+									"data": {
+										"path": "/Users/dupin/Downloads/Archive"
+									}
+								},
+								"title": "Open"
+							},
+							{
+								"reveal": "/Users/dupin/Downloads/Archive",
+								"title": "Reveal in Finder"
+							},
+							{
+								"copy": "/Users/dupin/Downloads/Archive",
+								"title": "Copy Path"
+							}
+						],
+						"id": "143246928",
+						"title": "Archive"
+					},
+					{
+						"actions": [
+							{
+								"run": {
+									"action": "open",
+									"data": {
+										"path": "/Users/dupin/Downloads/photo.JPG"
+									}
+								},
+								"title": "Open"
+							},
+							{
+								"reveal": "/Users/dupin/Downloads/photo.JPG",
+								"title": "Reveal in Finder"
+							},
+							{
+								"copy": "/Users/dupin/Downloads/photo.JPG",
+								"title": "Copy Path"
+							}
+						],
+						"id": "143246931",
+						"title": "photo.JPG"
+					},
+					{
+						"actions": [
+							{
+								"run": {
+									"action": "open",
+									"data": {
+										"path": "/Users/dupin/Downloads/old-invoice.pdf"
+									}
+								},
+								"title": "Open"
+							},
+							{
+								"reveal": "/Users/dupin/Downloads/old-invoice.pdf",
+								"title": "Reveal in Finder"
+							},
+							{
+								"copy": "/Users/dupin/Downloads/old-invoice.pdf",
+								"title": "Copy Path"
+							}
+						],
+						"id": "143246930",
+						"title": "old-invoice.pdf"
+					}
+				],
+				"selected": 0
+			}
+		},
+		{
+			"query": "pdf",
+			"expect": {
+				"rows": [
+					{
+						"actions": [
+							{
+								"run": {
+									"action": "open",
+									"data": {
+										"path": "/Users/dupin/Downloads/請求書 11月.pdf"
+									}
+								},
+								"title": "Open"
+							},
+							{
+								"reveal": "/Users/dupin/Downloads/請求書 11月.pdf",
+								"title": "Reveal in Finder"
+							},
+							{
+								"copy": "/Users/dupin/Downloads/請求書 11月.pdf",
+								"title": "Copy Path"
+							}
+						],
+						"id": "143246934",
+						"title": "請求書 11月.pdf"
+					},
+					{
+						"actions": [
+							{
+								"run": {
+									"action": "open",
+									"data": {
+										"path": "/Users/dupin/Downloads/Report 2026.pdf"
+									}
+								},
+								"title": "Open"
+							},
+							{
+								"reveal": "/Users/dupin/Downloads/Report 2026.pdf",
+								"title": "Reveal in Finder"
+							},
+							{
+								"copy": "/Users/dupin/Downloads/Report 2026.pdf",
+								"title": "Copy Path"
+							}
+						],
+						"id": "143246929",
+						"title": "Report 2026.pdf"
+					},
+					{
+						"actions": [
+							{
+								"run": {
+									"action": "open",
+									"data": {
+										"path": "/Users/dupin/Downloads/old-invoice.pdf"
+									}
+								},
+								"title": "Open"
+							},
+							{
+								"reveal": "/Users/dupin/Downloads/old-invoice.pdf",
+								"title": "Reveal in Finder"
+							},
+							{
+								"copy": "/Users/dupin/Downloads/old-invoice.pdf",
+								"title": "Copy Path"
+							}
+						],
+						"id": "143246930",
+						"title": "old-invoice.pdf"
+					}
+				],
+				"selected": 0
+			}
+		},
+		{
+			"query": "データ",
+			"expect": {
+				"rows": [
+					{
+						"actions": [
+							{
+								"run": {
+									"action": "open",
+									"data": {
+										"path": "/Users/dupin/Downloads/\u30c6\u3099\u30fc\u30bf.txt"
+									}
+								},
+								"title": "Open"
+							},
+							{
+								"reveal": "/Users/dupin/Downloads/\u30c6\u3099\u30fc\u30bf.txt",
+								"title": "Reveal in Finder"
+							},
+							{
+								"copy": "/Users/dupin/Downloads/\u30c6\u3099\u30fc\u30bf.txt",
+								"title": "Copy Path"
+							}
+						],
+						"id": "143246935",
+						"title": "データ.txt"
+					}
+				],
+				"selected": 0
+			}
+		},
+		{
+			"query": "report",
+			"expect": {
+				"rows": [
+					{
+						"actions": [
+							{
+								"run": {
+									"action": "open",
+									"data": {
+										"path": "/Users/dupin/Downloads/Report 2026.pdf"
+									}
+								},
+								"title": "Open"
+							},
+							{
+								"reveal": "/Users/dupin/Downloads/Report 2026.pdf",
+								"title": "Reveal in Finder"
+							},
+							{
+								"copy": "/Users/dupin/Downloads/Report 2026.pdf",
+								"title": "Copy Path"
+							}
+						],
+						"id": "143246929",
+						"title": "Report 2026.pdf"
+					}
+				],
+				"selected": 0
+			}
+		},
+		{
+			"activate": "Copy Path",
+			"expect": {
+				"effect": {
+					"copy": "/Users/dupin/Downloads/Report 2026.pdf"
+				}
+			}
+		},
+		{
+			"activate": "Reveal in Finder",
+			"expect": {
+				"effect": {
+					"reveal": "/Users/dupin/Downloads/Report 2026.pdf"
+				}
+			}
+		},
+		{
+			"activate": "Open",
+			"expect": {
+				"effect": {
+					"run": {
+						"action": "open",
+						"data": {
+							"path": "/Users/dupin/Downloads/Report 2026.pdf"
+						}
+					}
+				},
+				"panel": "hide"
+			}
+		}
+	]
+}
